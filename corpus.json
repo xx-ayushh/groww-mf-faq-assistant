@@ -1,0 +1,72 @@
+[
+  {
+    "id": "ppfas-flexi-cap-groww",
+    "title": "Parag Parikh Flexi Cap Fund Direct Growth - Groww",
+    "url": "https://groww.in/mutual-funds/parag-parikh-long-term-value-fund-direct-growth",
+    "category": "Scheme Page",
+    "content": "Parag Parikh Flexi Cap Fund Direct Growth: Expense ratio is 0.63% (Direct Plan). Exit load: 2% if redeemed within 365 days, 1% if redeemed after 365 days but within 730 days, nil after 730 days. Minimum SIP: Rs 1,000. Minimum lump sum: Rs 1,000. Benchmark: NIFTY 500 TRI. Riskometer: Very High Risk. Lock-in: No lock-in period."
+  },
+  {
+    "id": "ppfas-elss-groww",
+    "title": "Parag Parikh ELSS Tax Saver Fund Direct Growth - Groww",
+    "url": "https://groww.in/mutual-funds/parag-parikh-tax-saver-fund-direct-growth",
+    "category": "Scheme Page",
+    "content": "Parag Parikh ELSS Tax Saver Fund Direct Growth: Expense ratio is 0.62% (Direct Plan). Exit load: Nil (0%). Lock-in period: Mandatory 3 years (36 months) under Section 80C of the Income Tax Act. Minimum SIP: Rs 500. Minimum lump sum: Rs 500. Benchmark: NIFTY 500 TRI. Riskometer: Very High Risk."
+  },
+  {
+    "id": "ppfas-liquid-groww",
+    "title": "Parag Parikh Liquid Fund Direct Growth - Groww",
+    "url": "https://groww.in/mutual-funds/parag-parikh-liquid-fund-direct-growth",
+    "category": "Scheme Page",
+    "content": "Parag Parikh Liquid Fund Direct Growth: Expense ratio is 0.16% (Direct Plan). Exit load: Graded exit load for 7 days (0.0070% Day 1 down to 0.0045% Day 6, Nil from Day 7 onwards). Minimum SIP: Rs 1,000. Minimum lump sum: Rs 5,000. Benchmark: CRISIL Liquid Debt A-I Index. Riskometer: Low to Moderate Risk. Lock-in: No lock-in."
+  },
+  {
+    "id": "ppfas-conservative-hybrid-groww",
+    "title": "Parag Parikh Conservative Hybrid Fund Direct Growth - Groww",
+    "url": "https://groww.in/mutual-funds/parag-parikh-conservative-hybrid-fund-direct-growth",
+    "category": "Scheme Page",
+    "content": "Parag Parikh Conservative Hybrid Fund Direct Growth: Expense ratio is 0.33% (Direct Plan). Exit load: 1% if redeemed within 1 year (beyond 10% of units), nil after 1 year. Minimum SIP: Rs 1,000. Minimum lump sum: Rs 5,000. Benchmark: CRISIL Hybrid 85+15 Conservative Index. Riskometer: Moderately High Risk. Lock-in: No lock-in."
+  },
+  {
+    "id": "ppfas-official-factsheet",
+    "title": "PPFAS Mutual Fund Official Factsheets & Disclosures",
+    "url": "https://amc.ppfas.com/downloads/factsheet/",
+    "category": "AMC Factsheet",
+    "content": "Official monthly factsheets for all Parag Parikh Mutual Fund schemes including Flexi Cap, ELSS Tax Saver, Liquid, and Conservative Hybrid funds. Contains portfolio holdings, expense ratios, benchmarks, riskometers, and AUM."
+  },
+  {
+    "id": "ppfas-official-sid-kim",
+    "title": "PPFAS Scheme Information Document (SID) & KIM",
+    "url": "https://amc.ppfas.com/downloads/kim-sid-and-sai/",
+    "category": "AMC SID/KIM",
+    "content": "Key Information Memorandum (KIM), Scheme Information Document (SID), and Statement of Additional Information (SAI) for Parag Parikh Mutual Fund schemes, detailing investment objectives, asset allocation, exit loads, and minimum application amounts."
+  },
+  {
+    "id": "groww-capital-gains-statement",
+    "title": "How to Download Capital Gains & Tax Statements on Groww",
+    "url": "https://groww.in/help/mutual-funds/mf-reports/how-to-download-capital-gains-statement",
+    "category": "Statement Guide",
+    "content": "To download your Mutual Fund Capital Gains statement on Groww: Log in to Groww, go to Profile > Reports > Mutual Funds > Capital Gains / ELSS / Holding Statement, select the financial year, and click Download (PDF or Excel)."
+  },
+  {
+    "id": "groww-elss-lockin-help",
+    "title": "Groww Help: ELSS Lock-in Period Explained",
+    "url": "https://groww.in/help/mutual-funds/mf-elss/what-is-the-lock-in-period-for-elss-funds",
+    "category": "FAQ",
+    "content": "ELSS (Equity Linked Savings Scheme) mutual funds have a mandatory 3-year lock-in period from the date of each unit allotment. For SIPs, each monthly installment is locked in for 3 years from its respective allotment date."
+  },
+  {
+    "id": "amfi-riskometer",
+    "title": "AMFI Investor Education: Understanding Riskometer",
+    "url": "https://www.amfiindia.com/investor-corner/knowledge-center/riskometer.html",
+    "category": "AMFI Guide",
+    "content": "SEBI-mandated Riskometer classifies mutual fund schemes into six risk levels: Low, Low to Moderate, Moderate, Moderately High, High, and Very High. It helps investors assess the principal risk of a scheme."
+  },
+  {
+    "id": "sebi-mutual-fund-regulations",
+    "title": "SEBI Mutual Fund Expense Ratio & Exit Load Circulars",
+    "url": "https://www.sebi.gov.in/legal/circulars/oct-2018/total-expense-ratio-ter-and-performance-disclosure-for-mutual-funds_40797.html",
+    "category": "SEBI Circular",
+    "content": "SEBI regulates the Total Expense Ratio (TER) charged by mutual funds and requires transparent disclosure of direct vs regular plan expense ratios and exit loads."
+  }
+]
